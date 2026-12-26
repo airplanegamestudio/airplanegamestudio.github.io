@@ -3,105 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-QrZyGWLca/NjjhvvpqgmXmS5mHhnvERCzKCAnQYFZ04='; base-uri 'none'; form-action 'none'">
-<title>Rummy with five suits: the deck, the rounds and what a fifth suit changes</title>
-<meta name="description" content="Is there rummy with five suits? Yes. How a five-suit deck is made up, what the fifth suit does to sets and runs, and how Airplane Rummy plays it on iPhone and iPad.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-JKj6EsBq/gcAic/BRXQyWAAXnlAOfBYTWz/sGkgzfk4='; base-uri 'none'; form-action 'none'">
+<title>Five Suit Rummy: offline rummy for iPhone and iPad</title>
+<meta name="description" content="Rummy with five suits for 2 to 7 players: you and up to six computer players. Works offline, even in airplane mode. Free, with no ads and no account.">
 <link rel="canonical" href="https://airplanegamestudio.github.io/five-suit-rummy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Airplane Games">
-<meta property="og:title" content="Rummy with five suits: the deck, the rounds and what a fifth suit changes">
-<meta property="og:description" content="Is there rummy with five suits? Yes. How a five-suit deck is made up, what the fifth suit does to sets and runs, and how Airplane Rummy plays it on iPhone and iPad.">
+<meta property="og:title" content="Five Suit Rummy: offline rummy for iPhone and iPad">
+<meta property="og:description" content="Rummy with five suits for 2 to 7 players: you and up to six computer players. Works offline, even in airplane mode. Free, with no ads and no account.">
 <meta property="og:url" content="https://airplanegamestudio.github.io/five-suit-rummy/">
-<meta property="og:image" content="https://airplanegamestudio.github.io/airplane-rummy/ipad-your-draw.jpg">
+<meta property="og:image" content="https://airplanegamestudio.github.io/five-suit-rummy/ipad-your-draw.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="/airplane-rummy/icon.png">
-<link rel="apple-touch-icon" href="/airplane-rummy/icon.png">
-<style>:root{color-scheme:light dark;--ink:#1d1d1f;--muted:#5b5650;--paper:#faf6ef;--card:#fff;--line:#e3d8c7;--accent:#1f4f9a;--on-accent:#fff;--mark:#b4532f}@media (prefers-color-scheme:dark){:root{--ink:#f2efe9;--muted:#bdb6ab;--paper:#151412;--card:#201e1b;--line:#3a352e;--accent:#8ab4f8;--on-accent:#0d1b33;--mark:#e8956f}}*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:break-word}a{color:var(--accent)}a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}header{border-bottom:1px solid var(--line)}header .wrap{padding-top:.85rem;padding-bottom:.85rem}.site{font-weight:650;color:var(--ink);text-decoration:none}h1,h2,h3{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2}h1{font-size:2.1rem;margin:2rem 0 .75rem}h2{font-size:1.4rem;margin:2.25rem 0 .6rem}h3{font-size:1.2rem;margin:0 0 .35rem}p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin:0 0 .35rem}.lede{font-size:1.15rem}.small{font-size:.92rem;color:var(--muted)}.cta{margin:1.25rem 0 .4rem}.button{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:650;text-decoration:none;padding:.75rem 1.25rem;border-radius:999px}.mission{font-size:1.1rem}.game{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem}.game img{width:72px;height:72px;border-radius:16px;flex:0 0 auto}.game p{margin:0 0 .5rem}.links a{margin-right:1.25rem;display:inline-block}.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;width:fit-content;max-width:100%;margin:1.25rem auto 0;padding:.25rem 1.25rem 1rem;scroll-padding:0 1.25rem}.shots figure{margin:0;flex:0 0 auto;width:clamp(150px,42vw,196px);scroll-snap-align:start}.shots img,.wide img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.wide{margin:1.5rem 0}figcaption{font-size:.9rem;color:var(--muted);margin-top:.4rem}.draft{border:2px dashed var(--mark);border-radius:12px;padding:.25rem 1rem;margin:1.25rem 0}.draft-label{font-weight:700;color:var(--mark)}footer{border-top:1px solid var(--line);margin-top:3rem;color:var(--muted);font-size:.95rem}footer .wrap{padding-top:1.25rem;padding-bottom:2rem}.crumbs{margin:1.25rem 0 0}.crumbs+h1{margin-top:.75rem}.summary{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 1.25rem .25rem;margin:1.5rem 0 0}.summary h2{font-size:1.2rem;margin:1rem 0 .5rem}ol{margin:0 0 1rem;padding-left:1.5rem}table{width:100%;border-collapse:collapse;margin:.25rem 0 1rem;font-variant-numeric:tabular-nums}caption{text-align:left;font-size:.92rem;color:var(--muted);padding:0 0 .4rem}th,td{text-align:left;vertical-align:top;padding:.4rem .75rem .4rem 0;border-bottom:1px solid var(--line)}th{font-weight:650}h3{margin-top:1.5rem}.narrow{max-width:15rem}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://airplanegamestudio.github.io/five-suit-rummy/","url":"https://airplanegamestudio.github.io/five-suit-rummy/","name":"Rummy with five suits: the deck, the rounds and what a fifth suit changes","description":"Is there rummy with five suits? Yes. How a five-suit deck is made up, what the fifth suit does to sets and runs, and how Airplane Rummy plays it on iPhone and iPad.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Airplane Games","url":"https://airplanegamestudio.github.io/"},"breadcrumb":{"@id":"https://airplanegamestudio.github.io/five-suit-rummy/#breadcrumb"},"publisher":{"@type":"Organization","name":"Airplane Games Studio","email":"airplanegamestudio@gmail.com","url":"https://airplanegamestudio.github.io/","logo":"https://airplanegamestudio.github.io/airplane-rummy/icon.png"},"mainEntity":{"@id":"https://airplanegamestudio.github.io/five-suit-rummy/#article"}},{"@type":"Article","@id":"https://airplanegamestudio.github.io/five-suit-rummy/#article","mainEntityOfPage":{"@id":"https://airplanegamestudio.github.io/five-suit-rummy/"},"headline":"Rummy with five suits: what a fifth suit changes","description":"Is there rummy with five suits? Yes. How a five-suit deck is made up, what the fifth suit does to sets and runs, and how Airplane Rummy plays it on iPhone and iPad.","inLanguage":"en","datePublished":"2026-11-30","dateModified":"2026-11-30","image":"https://airplanegamestudio.github.io/airplane-rummy/ipad-your-draw.jpg","author":{"@type":"Organization","name":"Airplane Games Studio","url":"https://airplanegamestudio.github.io/"},"publisher":{"@type":"Organization","name":"Airplane Games Studio","email":"airplanegamestudio@gmail.com","url":"https://airplanegamestudio.github.io/","logo":"https://airplanegamestudio.github.io/airplane-rummy/icon.png"}},{"@type":"BreadcrumbList","@id":"https://airplanegamestudio.github.io/five-suit-rummy/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Airplane Games","item":"https://airplanegamestudio.github.io/"},{"@type":"ListItem","position":2,"name":"Rummy with five suits","item":"https://airplanegamestudio.github.io/five-suit-rummy/"}]}]}</script>
+<meta name="apple-itunes-app" content="app-id=6832850603">
+<link rel="icon" type="image/png" href="/five-suit-rummy/icon.png">
+<link rel="apple-touch-icon" href="/five-suit-rummy/icon.png">
+<style>:root{color-scheme:light dark;--ink:#1d1d1f;--muted:#5b5650;--paper:#faf6ef;--card:#fff;--line:#e3d8c7;--accent:#1f4f9a;--on-accent:#fff;--mark:#b4532f}@media (prefers-color-scheme:dark){:root{--ink:#f2efe9;--muted:#bdb6ab;--paper:#151412;--card:#201e1b;--line:#3a352e;--accent:#8ab4f8;--on-accent:#0d1b33;--mark:#e8956f}}*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:break-word}a{color:var(--accent)}a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}header{border-bottom:1px solid var(--line)}header .wrap{padding-top:.85rem;padding-bottom:.85rem}.site{font-weight:650;color:var(--ink);text-decoration:none}h1,h2,h3{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2}h1{font-size:2.1rem;margin:2rem 0 .75rem}h2{font-size:1.4rem;margin:2.25rem 0 .6rem}h3{font-size:1.2rem;margin:0 0 .35rem}p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin:0 0 .35rem}.lede{font-size:1.15rem}.small{font-size:.92rem;color:var(--muted)}.cta{margin:1.25rem 0 .4rem}.button{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:650;text-decoration:none;padding:.75rem 1.25rem;border-radius:999px}.mission{font-size:1.1rem}.game{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem}.game img{width:72px;height:72px;border-radius:16px;flex:0 0 auto}.game p{margin:0 0 .5rem}.links a{margin-right:1.25rem;display:inline-block}.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;width:fit-content;max-width:100%;margin:1.25rem auto 0;padding:.25rem 1.25rem 1rem;scroll-padding:0 1.25rem}.shots figure{margin:0;flex:0 0 auto;width:clamp(150px,42vw,196px);scroll-snap-align:start}.shots img,.wide img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.wide{margin:1.5rem 0}figcaption{font-size:.9rem;color:var(--muted);margin-top:.4rem}.draft{border:2px dashed var(--mark);border-radius:12px;padding:.25rem 1rem;margin:1.25rem 0}.draft-label{font-weight:700;color:var(--mark)}footer{border-top:1px solid var(--line);margin-top:3rem;color:var(--muted);font-size:.95rem}footer .wrap{padding-top:1.25rem;padding-bottom:2rem}.glance{display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1.25rem;margin:0 0 .75rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.25rem}.glance dt{font-weight:650}.glance dd{margin:0}@media (max-width:30rem){.glance{grid-template-columns:1fr;gap:0}.glance dd{margin:0 0 .6rem}}.faq h3{font-size:1.1rem;margin:1.25rem 0 .3rem}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Five Suit Rummy","description":"Rummy with five suits for 2 to 7 players: you and up to six computer players. Works offline, even in airplane mode. Free, with no ads and no account.","url":"https://airplanegamestudio.github.io/five-suit-rummy/","applicationCategory":"GameApplication","applicationSubCategory":"Card game","operatingSystem":"iOS 15 or later, iPadOS 15 or later","contentRating":"4+","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.apple.com/us/app/five-suit-rummy/id6832850603"},"downloadUrl":"https://apps.apple.com/us/app/five-suit-rummy/id6832850603","sameAs":["https://apps.apple.com/us/app/five-suit-rummy/id6832850603"],"image":"https://airplanegamestudio.github.io/five-suit-rummy/icon.png","screenshot":["https://airplanegamestudio.github.io/five-suit-rummy/iphone-your-draw.jpg","https://airplanegamestudio.github.io/five-suit-rummy/iphone-how-many-play.jpg","https://airplanegamestudio.github.io/five-suit-rummy/iphone-late-hand.jpg","https://airplanegamestudio.github.io/five-suit-rummy/iphone-round-scores.jpg","https://airplanegamestudio.github.io/five-suit-rummy/iphone-first-hand-guide.jpg","https://airplanegamestudio.github.io/five-suit-rummy/ipad-your-draw.jpg"],"featureList":["Rummy with five suits: hearts, clubs, spades, diamonds and planes","2 to 7 players: you and 1 to 6 computer players","Works offline, including airplane mode","Free, with no ads, no account and nothing to buy","No timer: take each turn at your own pace"],"publisher":{"@type":"Organization","name":"Airplane Games Studio","email":"airplanegamestudio@gmail.com","url":"https://airplanegamestudio.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://airplanegamestudio.github.io/five-suit-rummy/#questions","url":"https://airplanegamestudio.github.io/five-suit-rummy/","name":"Five Suit Rummy: questions people ask","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is Five Suit Rummy free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is free on the App Store: no ads, nothing to buy, no account."}},{"@type":"Question","name":"Does it have ads?","acceptedAnswer":{"@type":"Answer","text":"No. It shows no ads, and it sells nothing, so there are no purchases or subscriptions."}},{"@type":"Question","name":"Does it work offline, in airplane mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. It works without wifi, airplane mode included. You can open it with no signal at all and play a whole match. It downloads nothing."}},{"@type":"Question","name":"Does it work on iPhone and iPad?","acceptedAnswer":{"@type":"Answer","text":"Yes. It requires iOS 15.0 or later on iPhone and iPadOS 15.0 or later on iPad. It isn't available on Android."}},{"@type":"Question","name":"How many people can play?","acceptedAnswer":{"@type":"Answer","text":"Two to seven: you and 1 to 6 computer players. Every other seat is a computer player, so you can't play it against other people."}},{"@type":"Question","name":"How long does a match take?","acceptedAnswer":{"@type":"Answer","text":"About fifteen to twenty minutes, over eleven rounds. The game saves as you play, so you can close it and pick up where you stopped."}},{"@type":"Question","name":"Is there a timer?","acceptedAnswer":{"@type":"Answer","text":"No. Take each turn at your own pace. The game never asks for notifications either, so it won't remind you to play."}},{"@type":"Question","name":"Does it collect any data?","acceptedAnswer":{"@type":"Answer","text":"No. Its App Store listing says Data Not Collected, and the privacy policy sets out what stays on your device."}},{"@type":"Question","name":"How do you play?","acceptedAnswer":{"@type":"Answer","text":"On your turn, take the face-up card or draw from the deck, arrange your cards into sets and runs, then discard one. When every card you keep is in a set or a run, you can go out, and the lowest total after eleven rounds wins."}},{"@type":"Question","name":"What does the fifth suit change?","acceptedAnswer":{"@type":"Answer","text":"Besides hearts, clubs, spades and diamonds there is a suit of planes, so each rank comes ten times in the deck. That makes a pair likelier to become a set than two cards in a row are to become a run. Rummy with five suits explains why."}}]}</script>
 </head>
 <body>
 <header><div class="wrap"><a class="site" href="/">Airplane Games</a></div></header>
 <main>
 <section class="wrap">
-<p class="crumbs small"><a href="/">Airplane Games</a> › Rummy with five suits</p>
-<h1>Rummy with five suits: what a fifth suit changes</h1>
-<p class="lede">Most rummy games are played with an ordinary deck of four suits. Some add a fifth, and that one change shifts which melds come easily. This page explains how a five-suit deck is made up, what it does to sets and runs, and how Airplane Rummy, our five-suit rummy for iPhone and iPad, deals and scores it.</p>
-<div class="summary">
-<h2 id="short">In short</h2>
-<ul>
-<li>Yes, there is rummy with five suits. Airplane Rummy: Five Suits is one, and its fifth suit is planes, beside hearts, clubs, spades and diamonds.</li>
-<li>A fifth suit means more cards of each rank, so a pair is likelier to become a set than two cards in a row are to become a run.</li>
-<li>Runs still go in one suit, and each suit is a smaller share of the deck: a fifth rather than a quarter.</li>
-<li>Airplane Rummy plays eleven rounds, from 3 cards up to 13, and the rank that matches the cards dealt is wild.</li>
+<h1>Five Suit Rummy</h1>
+<p class="lede">A rummy card game with five suits, for iPhone and iPad. You play against computer players, offline, so it works in airplane mode with no Wi-Fi needed.</p>
+<p class="cta"><a class="button" href="https://apps.apple.com/us/app/five-suit-rummy/id6832850603">Get it free on the App Store</a></p>
+<p class="small">For iPhone and iPad with iOS 15 or later. Five Suit Rummy was called Airplane Rummy until version 1.0.10.</p>
+<ul class="facts">
+<li>Five suits: hearts, clubs, spades, diamonds and planes</li>
+<li>2 to 7 players: you and 1 to 6 computer players</li>
+<li>Works offline, including airplane mode</li>
+<li>Free, with no ads, no account and nothing to buy</li>
+<li>No timer: take each turn at your own pace</li>
 </ul>
+</section>
+<section class="gallery" aria-label="Screenshots from iPhone">
+<div class="shots">
+<figure><img class="shot" src="/five-suit-rummy/iphone-your-draw.jpg" width="603" height="1311" alt="Round 5 of 11 at a five-player table, with sevens wild. Your hand has a set of four sixes and a wild seven, and two loose cards."><figcaption>Your turn: take the face-up card or draw from the deck.</figcaption></figure>
+<figure><img class="shot" src="/five-suit-rummy/iphone-how-many-play.jpg" width="603" height="1311" alt="The start screen: Five Suit Rummy over a fan of five cards, player counts from 2 to 7 with 5 selected, and the Play button. You and four computer players." loading="lazy"><figcaption>Choose 2 to 7 players.</figcaption></figure>
+<figure><img class="shot" src="/five-suit-rummy/iphone-late-hand.jpg" width="603" height="1311" alt="Round 10 of 11, with queens wild. Twelve cards: two sets that use a Joker and wild queens, and four loose cards." loading="lazy"><figcaption>Later rounds deal more cards: twelve here, with queens wild.</figcaption></figure>
+<figure><img class="shot" src="/five-suit-rummy/iphone-round-scores.jpg" width="603" height="1311" alt="Round 5 scores after Nina went out, lowest first, with the cards each player was left holding and what round 6 needs to go out." loading="lazy"><figcaption>Scores after every round. Lowest total wins.</figcaption></figure>
+<figure><img class="shot" src="/five-suit-rummy/iphone-first-hand-guide.jpg" width="603" height="1311" alt="The first page of How to play, Make melds: a run of the 4, 5 and 6 of hearts, and a set of three nines." loading="lazy"><figcaption>How to play starts with melds: a run and a set.</figcaption></figure>
 </div>
 </section>
-<section class="wrap" aria-labelledby="is-there">
-<h2 id="is-there">Is there a rummy game with five suits?</h2>
-<p>Yes. Rummy is a family of games rather than one game, and some of them use a deck with five suits instead of four. Airplane Rummy: Five Suits is one of them: rummy for iPhone and iPad, where you play against 1 to 6 computer players.</p>
-<p>A fifth suit isn't a new idea. In the late 1930s, packs of 65 cards with a fifth suit were sold for a five-suit version of bridge.</p>
+<section class="wrap" aria-labelledby="how-to-play">
+<h2 id="how-to-play">How to play</h2>
+<p>A match is eleven rounds. The first round deals three cards and each round deals one more, up to thirteen in the last. The card that matches the hand size is wild: threes in the first round, kings in the last. Jokers are always wild.</p>
+<p>On your turn, take the face-up card from the discard pile or draw from the deck. Arrange your cards into sets (three or more of one rank) and runs (three or more in a row in one suit), then discard one card.</p>
+<p>When every card you keep is in a set or a run, you can go out. Everyone else then gets one final turn. Cards left over count against you, and the lowest total after eleven rounds wins.</p>
+<p>The deck is two packs of 58 cards, 116 in all: 3 through King in each of the five suits, plus six Jokers.</p>
+<p><a href="/five-suit-rummy/how-to-play/">Read the full rules</a>: a table of every round, how scoring works and one round played through.</p>
+<figure class="wide"><img src="/five-suit-rummy/ipad-your-draw.jpg" width="1376" height="1032" alt="The same round 5 table on iPad, in landscape, with the whole table and your hand on one screen." loading="lazy"><figcaption>The same table on iPad.</figcaption></figure>
 </section>
-<section class="wrap" aria-labelledby="deck">
-<h2 id="deck">The deck</h2>
-<p>An ordinary deck has 52 cards: four suits of 13 ranks, from ace to King. Airplane Rummy's deck is two packs of 58 cards, 116 in all. Each pack has the five suits from 3 to King, eleven ranks in each, and three Jokers. There are no aces or twos.</p>
-<table>
-<caption>An ordinary deck beside Airplane Rummy's deck</caption>
-<thead><tr><th scope="col">Count</th><th scope="col">One ordinary deck</th><th scope="col">Airplane Rummy</th></tr></thead>
-<tbody>
-<tr><td>Suits</td><td>4</td><td>5</td></tr>
-<tr><td>Ranks</td><td>13: ace to King</td><td>11: 3 to King</td></tr>
-<tr><td>Copies of each card</td><td>1</td><td>2</td></tr>
-<tr><td>Cards of each rank</td><td>4</td><td>10</td></tr>
-<tr><td>Cards of each suit</td><td>13</td><td>22</td></tr>
-<tr><td>Jokers</td><td>None of the 52</td><td>6</td></tr>
-<tr><td>Cards in all</td><td>52</td><td>116</td></tr>
-</tbody>
-</table>
+<section class="wrap" aria-labelledby="learn">
+<h2 id="learn">Learn as you play</h2>
+<p>Your first hand comes with a tip, and How to play is four short pages with pictures. After each round, the score sheet shows the cards each player was left holding and how the points add up, so you can see where your score came from. While you arrange your hand, you can undo a move before you discard.</p>
 </section>
-<section class="wrap" aria-labelledby="changes">
-<h2 id="changes">What the fifth suit changes</h2>
-<h3>Sets come more easily</h3>
-<p>A set is three or more cards of one rank. With five suits and two copies of every card, each rank comes ten times in the deck, so more cards can join any set. A set can also grow long: in Airplane Rummy a set may hold any number of one rank, both copies of a card included.</p>
-<h3>Runs stay in one suit</h3>
-<p>A run is three or more cards in a row in one suit, such as the 4, 5 and 6 of planes. Each suit is a fifth of the deck's suited cards rather than a quarter. In Airplane Rummy a run may read up or down, goes no lower than 3 and no higher than King, so it holds at most eleven cards, and it never turns the corner from King back to 3.</p>
-<h3>A pair or two in a row</h3>
-<p>Put together, the fifth suit tips rummy toward sets. Here are the cards that would complete each start, not counting wild cards, and when none of the cards is of the round's wild rank:</p>
-<table>
-<caption>Cards in the deck that complete what you hold</caption>
-<thead><tr><th scope="col">You hold</th><th scope="col">One ordinary deck</th><th scope="col">Two ordinary decks</th><th scope="col">Airplane Rummy</th></tr></thead>
-<tbody>
-<tr><td>A pair, such as two 9s</td><td>2</td><td>6</td><td>8</td></tr>
-<tr><td>Two in a row in one suit, such as the 8 and 9 of hearts</td><td>2</td><td>4</td><td>4</td></tr>
-</tbody>
-</table>
-<p>With one ordinary deck the two are even. With Airplane Rummy's deck, a pair has twice as many cards that finish it. That is why the <a href="/airplane-rummy/strategy/">strategy guide</a> says to keep the pair when you have to break something up.</p>
-<h3>More wild cards</h3>
-<p>Every card of the round's wild rank is wild, in all five suits. With the six Jokers, that makes 16 wild cards in every round, out of 116. A wild card can stand in for any card in a set or a run.</p>
+<section class="wrap" aria-labelledby="who">
+<h2 id="who">Who it is for</h2>
+<p>Adults who like rummy and want a card game that works without a signal: on a flight, on a train, or anywhere the Wi-Fi is bad. A match takes about fifteen to twenty minutes. The game saves as you play, so you can close it and pick up where you stopped.</p>
 </section>
-<section class="wrap" aria-labelledby="rounds">
-<h2 id="rounds">How Airplane Rummy deals and scores it</h2>
-<p>A match is eleven rounds. Round 1 deals 3 cards, and each round deals one more, up to 13 in round 11. The rank that matches the number of cards dealt is wild: 3s in round 1, Jacks in round 9 and Kings in round 11. Jokers are always wild.</p>
-<p>On your turn, take the face-up card or draw from the deck, then discard one. Your sets and runs stay in your hand. When every card you keep fits a set or a run, you can go out, and everyone else gets one final turn.</p>
-<p>Cards left over count against you: 3 to 10 the number on the card, Jack 11, Queen 12, King 13, a card of the wild rank 20 and a Joker 50. The lowest total after round 11 wins.</p>
-<p>The full rules, with a table of every round and one round played through, are on the <a href="/airplane-rummy/how-to-play/">How to play page</a>.</p>
-<p>How other rummy games differ, from gin rummy to games with rounds that grow: <a href="/rummy-rules-and-variants/">rummy rules and variants</a>.</p>
-</section>
-<section class="wrap" aria-labelledby="play">
-<h2 id="play">Play it</h2>
-<p>Airplane Rummy: Five Suits is our game. It is free on the App Store for iPhone and iPad with iOS 15 or later, with no ads, no account and nothing to buy, and it works offline, even in airplane mode. You play against 1 to 6 computer players, so you can't play it against other people, and it isn't available on Android.</p>
-<p class="cta"><a class="button" href="https://apps.apple.com/us/app/airplane-rummy-five-suits/id6832850603">Get it free on the App Store</a></p>
-<p>More about the game, with screenshots: <a href="/airplane-rummy/">Airplane Rummy: Five Suits</a>. Questions? Write to <a href="mailto:airplanegamestudio@gmail.com">airplanegamestudio@gmail.com</a>.</p>
-</section>
-<section class="wrap no-print" aria-labelledby="more-guides">
-<h2 id="more-guides">More guides</h2>
+<section class="wrap" aria-labelledby="guides">
+<h2 id="guides">Guides</h2>
 <ul>
-<li><a href="/airplane-rummy/how-to-play/">How to play Airplane Rummy</a>: the deck, the eleven rounds, wild cards, scoring and a worked round.</li>
-<li><a href="/airplane-rummy/strategy/">Rummy strategy</a>: going out, holding wild cards and what costs points.</li>
-<li><a href="/airplane-rummy/score-sheet/">Printable rummy score sheet</a>: eleven rounds and up to seven players, as a page or a PDF.</li>
+<li><a href="/five-suit-rummy/strategy/">Rummy strategy</a>: going out, holding wild cards and what costs points.</li>
+<li><a href="/five-suit-rummy/score-sheet/">Printable rummy score sheet</a>: eleven rounds and up to seven players, as a page or a PDF.</li>
 <li><a href="/rummy-rules-and-variants/">Rummy rules and variants</a>: what rummy games share, and what changes from one to the next.</li>
 <li><a href="/offline-card-games-for-flights/">Card games to play offline on a flight</a>: with a deck of cards, or a phone in airplane mode.</li>
+<li><a href="/rummy-with-five-suits/">Rummy with five suits</a>: the deck, the rounds and what a fifth suit changes.</li>
 <li><a href="/offline-card-games-with-no-ads/">Offline card games with no ads</a>: how to check an iPhone or iPad game before you rely on it.</li>
 </ul>
+</section>
+<section class="wrap" aria-labelledby="at-a-glance">
+<h2 id="at-a-glance">At a glance</h2>
+<dl class="glance">
+<dt>What it is</dt><dd>Five Suit Rummy is rummy with a fifth suit, Planes, and a hand that keeps growing.</dd>
+<dt>iPhone</dt><dd>Requires iOS 15.0 or later.</dd>
+<dt>iPad</dt><dd>Requires iPadOS 15.0 or later.</dd>
+<dt>Price</dt><dd>Free</dd>
+<dt>Offline</dt><dd>It works without wifi, airplane mode included.</dd>
+<dt>Ads</dt><dd>No ads, nothing to buy, no account.</dd>
+<dt>App Privacy</dt><dd>Data Not Collected</dd>
+<dt>Age Rating</dt><dd>4+</dd>
+<dt>App Store</dt><dd><a href="https://apps.apple.com/us/app/five-suit-rummy/id6832850603">https://apps.apple.com/us/app/five-suit-rummy/id6832850603</a></dd>
+</dl>
+<p class="small">Each line is in the App Store listing's own words, checked against the live listing on 26 December 2026.</p>
+</section>
+<section class="wrap faq" aria-labelledby="questions">
+<h2 id="questions">Questions people ask</h2>
+<h3>Is Five Suit Rummy free?</h3>
+<p>Yes, it is free on the App Store: no ads, nothing to buy, no account.</p>
+<h3>Does it have ads?</h3>
+<p>No. It shows no ads, and it sells nothing, so there are no purchases or subscriptions.</p>
+<h3>Does it work offline, in airplane mode?</h3>
+<p>Yes. It works without wifi, airplane mode included. You can open it with no signal at all and play a whole match. It downloads nothing.</p>
+<h3>Does it work on iPhone and iPad?</h3>
+<p>Yes. It requires iOS 15.0 or later on iPhone and iPadOS 15.0 or later on iPad. It isn't available on Android.</p>
+<h3>How many people can play?</h3>
+<p>Two to seven: you and 1 to 6 computer players. Every other seat is a computer player, so you can't play it against other people.</p>
+<h3>How long does a match take?</h3>
+<p>About fifteen to twenty minutes, over eleven rounds. The game saves as you play, so you can close it and pick up where you stopped.</p>
+<h3>Is there a timer?</h3>
+<p>No. Take each turn at your own pace. The game never asks for notifications either, so it won't remind you to play.</p>
+<h3>Does it collect any data?</h3>
+<p>No. Its App Store listing says Data Not Collected, and the <a href="/five-suit-rummy/privacy/">privacy policy</a> sets out what stays on your device.</p>
+<h3>How do you play?</h3>
+<p>On your turn, take the face-up card or draw from the deck, arrange your cards into sets and runs, then discard one. When every card you keep is in a set or a run, you can go out, and the lowest total after eleven rounds wins.</p>
+<h3>What does the fifth suit change?</h3>
+<p>Besides hearts, clubs, spades and diamonds there is a suit of planes, so each rank comes ten times in the deck. That makes a pair likelier to become a set than two cards in a row are to become a run. <a href="/rummy-with-five-suits/">Rummy with five suits</a> explains why.</p>
+</section>
+<section class="wrap" aria-labelledby="privacy">
+<h2 id="privacy">Privacy</h2>
+<p>The game collects no data. Your match and your settings stay on your device. The <a href="/five-suit-rummy/privacy/">privacy policy</a> has the details, including the age-range check that some U.S. states require.</p>
+</section>
+<section class="wrap" aria-labelledby="help">
+<h2 id="help">Help</h2>
+<p>Questions, or something not working? See the <a href="/five-suit-rummy/support/">support page</a> or write to <a href="mailto:airplanegamestudio@gmail.com">airplanegamestudio@gmail.com</a>.</p>
 </section>
 </main>
 <footer><div class="wrap"><p>Airplane Games Studio · <a href="mailto:airplanegamestudio@gmail.com">airplanegamestudio@gmail.com</a></p></div></footer>

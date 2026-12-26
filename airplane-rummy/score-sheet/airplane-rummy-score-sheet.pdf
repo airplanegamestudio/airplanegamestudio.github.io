@@ -16,7 +16,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 3828 >>
+<< /Length 3818 >>
 stream
 BT /F2 20 Tf 0 g 40 742 Td (Rummy score sheet) Tj ET
 BT /F1 10 Tf 0 g 40 722 Td (Eleven rounds, up to seven players. Write each player's name at the top of a column.) Tj ET
@@ -95,8 +95,8 @@ BT /F1 10 Tf 0 g 40 150 Td (A card of the round's wild rank: 20. A Joker: 50.) T
 BT /F1 10 Tf 0 g 40 136 Td (Cards in sets and runs: 0.) Tj ET
 BT /F1 10 Tf 0 g 40 122 Td (Whoever goes out scores 0 for the round. The lowest total after round 11 wins.) Tj ET
 BT /F1 9 Tf 0.3 g 40 96 Td (For another rummy game, leave the Cards and Wild columns blank and count your game's own points.) Tj ET
-BT /F1 8.5 Tf 0.3 g 40 54 Td (Airplane Rummy: Five Suits keeps this sheet for you on iPhone and iPad.) Tj ET
-BT /F1 8.5 Tf 0.3 g 40 42 Td (airplanegamestudio.github.io/airplane-rummy/score-sheet/) Tj ET
+BT /F1 8.5 Tf 0.3 g 40 54 Td (Five Suit Rummy keeps this sheet for you on iPhone and iPad.) Tj ET
+BT /F1 8.5 Tf 0.3 g 40 42 Td (airplanegamestudio.github.io/five-suit-rummy/score-sheet/) Tj ET
 
 endstream
 endobj
@@ -112,9 +112,9 @@ xref
 0000000318 00000 n 
 0000000415 00000 n 
 0000000517 00000 n 
-0000004397 00000 n 
+0000004387 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-4503
+4493
 %%EOF
