@@ -11,4 +11,5 @@ https://airplanegamestudio.github.io/five-suit-rummy/support/
 https://airplanegamestudio.github.io/offline-card-games-for-flights/
 https://airplanegamestudio.github.io/offline-card-games-with-no-ads/
 https://airplanegamestudio.github.io/rummy-rules-and-variants/
+https://airplanegamestudio.github.io/rummy-score-keeper/
 https://airplanegamestudio.github.io/rummy-with-five-suits/

@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-D3XqZ8Rvo3wDuXN9Q0s2ZDVAr12n+4j3ELHORjizYdE='; script-src 'sha256-OI0Zjtj4MzXcoo/w6WNFACCEyJVhEd4zs3MiFLSm5ew='; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Rummy score keeper: a free score calculator for your phone</title>
+<meta name="description" content="Put in the names, then each round&#x27;s points, and see who&#x27;s ahead. For rummy with real cards: gin, 500, contract and pool rummy too. Nothing to install.">
+<link rel="canonical" href="https://airplanegamestudio.github.io/rummy-score-keeper/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Airplane Games">
+<meta property="og:title" content="Rummy score keeper: a free score calculator for your phone">
+<meta property="og:description" content="Put in the names, then each round&#x27;s points, and see who&#x27;s ahead. For rummy with real cards: gin, 500, contract and pool rummy too. Nothing to install.">
+<meta property="og:url" content="https://airplanegamestudio.github.io/rummy-score-keeper/">
+<meta property="og:image" content="https://airplanegamestudio.github.io/rummy-score-keeper/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/rummy-score-keeper/icon.png">
+<link rel="apple-touch-icon" href="/rummy-score-keeper/icon.png">
+<style>:root{color-scheme:light dark;--ink:#1d1d1f;--muted:#5b5650;--paper:#faf6ef;--card:#fff;--line:#e3d8c7;--accent:#1f4f9a;--on-accent:#fff;--mark:#b4532f}@media (prefers-color-scheme:dark){:root{--ink:#f2efe9;--muted:#bdb6ab;--paper:#151412;--card:#201e1b;--line:#3a352e;--accent:#8ab4f8;--on-accent:#0d1b33;--mark:#e8956f}}*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:break-word}a{color:var(--accent)}a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}header{border-bottom:1px solid var(--line)}header .wrap{padding-top:.85rem;padding-bottom:.85rem}.site{font-weight:650;color:var(--ink);text-decoration:none}h1,h2,h3{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2}h1{font-size:2.1rem;margin:2rem 0 .75rem}h2{font-size:1.4rem;margin:2.25rem 0 .6rem}h3{font-size:1.2rem;margin:0 0 .35rem}p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin:0 0 .35rem}.lede{font-size:1.15rem}.small{font-size:.92rem;color:var(--muted)}.cta{margin:1.25rem 0 .4rem}.button{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:650;text-decoration:none;padding:.75rem 1.25rem;border-radius:999px}.mission{font-size:1.1rem}.game{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem}.game img{width:72px;height:72px;border-radius:16px;flex:0 0 auto}.game p{margin:0 0 .5rem}.links a{margin-right:1.25rem;display:inline-block}.shots{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;width:fit-content;max-width:100%;margin:1.25rem auto 0;padding:.25rem 1.25rem 1rem;scroll-padding:0 1.25rem}.shots figure{margin:0;flex:0 0 auto;width:clamp(150px,42vw,196px);scroll-snap-align:start}.shots img,.wide img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.wide{margin:1.5rem 0}figcaption{font-size:.9rem;color:var(--muted);margin-top:.4rem}.draft{border:2px dashed var(--mark);border-radius:12px;padding:.25rem 1rem;margin:1.25rem 0}.draft-label{font-weight:700;color:var(--mark)}footer{border-top:1px solid var(--line);margin-top:3rem;color:var(--muted);font-size:.95rem}footer .wrap{padding-top:1.25rem;padding-bottom:2rem}.crumbs{margin:1.25rem 0 0}.crumbs+h1{margin-top:.75rem}.summary{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 1.25rem .25rem;margin:1.5rem 0 0}.summary h2{font-size:1.2rem;margin:1rem 0 .5rem}ol{margin:0 0 1rem;padding-left:1.5rem}table{width:100%;border-collapse:collapse;margin:.25rem 0 1rem;font-variant-numeric:tabular-nums}caption{text-align:left;font-size:.92rem;color:var(--muted);padding:0 0 .4rem}th,td{text-align:left;vertical-align:top;padding:.4rem .75rem .4rem 0;border-bottom:1px solid var(--line)}th{font-weight:650}h3{margin-top:1.5rem}.narrow{max-width:15rem}#keeper{--key:3rem;-webkit-tap-highlight-color:transparent}@supports (height:1dvh){#keeper{--key:min(3.6rem,9dvh)}}#keeper .crumbs{margin-top:.8rem}#keeper h1{font-size:1.75rem;margin:.4rem 0 .2rem}#keeper h2{font-size:1.2rem;margin:.6rem 0 .4rem}#keeper [hidden],#sk-ours[hidden]{display:none}#keeper button,#keeper input,#keeper select{font:inherit;color:inherit;touch-action:manipulation}#keeper button{min-height:2.75rem;padding:.4rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:12px;font-weight:600;cursor:pointer;-webkit-user-select:none;user-select:none}#keeper button:active{background:var(--line)}#keeper button:focus-visible,#keeper input:focus-visible,#keeper select:focus-visible{outline:3px solid var(--mark);outline-offset:1px}#keeper .sk-main,#keeper .sk-main:active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}#keeper .sk-main:active{opacity:.8}#sk-names{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.sk-name{position:relative}.sk-name input{width:100%;min-height:2.75rem;padding:.3rem .8rem;background:var(--card);border:1px solid var(--line);border-radius:12px}.sk-name input:has(+button:not([hidden])){padding-right:2.6rem}.sk-name input::placeholder{color:var(--muted);opacity:.75}#keeper .sk-x{position:absolute;top:0;right:0;width:2.6rem;padding:0;border:0;background:none;font-weight:400;font-size:1.3rem;color:var(--muted)}#sk-styles{border:0;padding:0;margin:.8rem 0 0;min-width:0}#sk-styles legend{font:600 1.2rem/1.2 ui-serif,"New York",Georgia,"Times New Roman",serif;padding:0;margin:0 0 .4rem}#sk-styles label{display:flex;gap:.7rem;align-items:center;padding:.4rem .8rem;margin:0 0 .4rem;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:.92rem;line-height:1.3;color:var(--muted);cursor:pointer}#sk-styles label:has(:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}#sk-styles strong{display:block;font-size:1rem;color:var(--ink)}#sk-styles input{flex:0 0 auto;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--accent)}.sk-ends{display:flex;gap:.45rem;font-size:1rem;align-items:center;margin:.6rem 0 0}.sk-ends label{flex:0 0 auto}.sk-ends select,.sk-ends input{min-height:2.75rem;padding:.3rem .5rem;background:var(--card);border:1px solid var(--line);border-radius:12px}.sk-ends select{flex:1 1 auto;min-width:0;max-width:20rem;padding-right:1.7rem;-webkit-appearance:none;appearance:none;background:linear-gradient(45deg,transparent 50%,var(--muted) 50%) right 1.05rem center/.36rem .36rem no-repeat,linear-gradient(-45deg,transparent 50%,var(--muted) 50%) right .7rem center/.36rem .36rem no-repeat,var(--card)}.sk-ends input{flex:0 0 3.9rem;width:3.9rem;text-align:center}.sk-bar{position:sticky;bottom:0;display:flex;gap:.6rem;margin:auto -1.25rem 0;padding:.7rem 1.25rem calc(.7rem + env(safe-area-inset-bottom));background:var(--paper)}#keeper .sk-bar button{min-height:3.2rem;white-space:nowrap}#keeper .sk-bar .sk-main{flex:1;font-size:1.15rem;border-radius:999px}#sk-play{display:flex;flex-direction:column;min-height:calc(100dvh - 7.6rem)}#sk-play h2{font-size:1.65rem;margin:.2rem 0 .1rem}#sk-play .small{margin:0 0 .6rem}#sk-board{list-style:none;margin:0 0 .4rem;padding:0}#sk-board li{display:flex;align-items:center;gap:.6rem;min-height:2.75rem;margin:0;padding:.2rem .8rem;border-bottom:1px solid var(--line)}#sk-board .sk-first{background:var(--card);border:1px solid var(--mark);border-radius:12px;font-weight:650}.sk-place{flex:0 0 1.2rem;color:var(--muted)}.sk-who{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sk-last{color:var(--muted);font-weight:400;font-size:.92rem}.sk-total{min-width:3rem;text-align:right;font-size:1.35rem;font-weight:650}.sk-last,.sk-total,.sk-typed,.sk-worth,#sk-rounds td{font-variant-numeric:tabular-nums}.sk-gone{color:var(--muted)}#sk-history{margin:.6rem 0 0}#sk-rounds{table-layout:fixed;margin:0;min-width:18rem}#sk-rounds th,#sk-rounds td{padding:.3rem .2rem;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle}#sk-rounds .sk-round{width:4.2rem;padding-left:0;text-align:left}#sk-rounds tbody tr{cursor:pointer}#keeper .sk-fix{min-width:2.75rem;min-height:2.4rem;padding:0;color:var(--accent)}#sk-history{order:2}#sk-more{order:3}#sk-play .sk-bar{order:4}.sk-finished #sk-more{order:0}.sk-finished #sk-ours{order:1;font-size:.95rem;color:var(--muted)}#sk-more{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 .4rem}#keeper #sk-more button{border-radius:999px;font-weight:400}#keeper #sk-ours{margin:.6rem 0 .2rem}.sk-playing #keeper .crumbs{display:none}.sk-playing #keeper h1{font-size:1rem;margin:.7rem 0 0;color:var(--muted);font-family:inherit}#sk-entry{position:fixed;z-index:5;top:0;left:0;right:0;height:100%;height:100dvh;display:flex;flex-direction:column;max-width:44rem;margin:0 auto;padding:.5rem 1.25rem calc(.6rem + env(safe-area-inset-bottom));background:var(--paper);outline:0;overscroll-behavior:contain;touch-action:manipulation}.sk-entering,.sk-entering body{overflow:hidden}.sk-entering body::before{content:"";position:fixed;z-index:4;inset:0;background:var(--paper)}.sk-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:2.75rem}#sk-close{justify-self:start}#sk-drop{grid-column:3;justify-self:end}#sk-ask{margin:.3rem 0 .4rem;font:600 1.4rem/1.2 ui-serif,"New York",Georgia,"Times New Roman",serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#sk-people{flex:1 1 0;min-height:0;overflow-y:auto;list-style:none;margin:0 0 .5rem;padding:2px}#sk-people li{display:flex;gap:.4rem;margin:0 0 .25rem}#keeper .sk-person{flex:1;min-width:0;display:flex;align-items:center;gap:.6rem;min-height:min(2.75rem,6.4dvh);padding:.1rem .8rem;text-align:left;font-weight:400;border-color:transparent;background:none}#keeper .sk-active .sk-person{background:var(--card);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);font-weight:650}.sk-many{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;align-content:start;column-gap:.4rem}.sk-many .sk-won{grid-column:span 2}.sk-many .sk-active .sk-typed{display:none}#keeper .sk-many .sk-person{padding:.1rem .6rem}.sk-typed{flex:0 1 auto;min-width:0;overflow:hidden;white-space:nowrap;display:flex;justify-content:flex-end;color:var(--muted);font-weight:400;font-size:.92rem}.sk-worth{min-width:2.5rem;text-align:right;font-size:1.25rem;font-weight:650}.sk-waiting{color:var(--muted);opacity:.6}#keeper .sk-double{flex:0 0 auto;min-height:0;padding:0 .8rem;border-radius:999px;font-size:.92rem}#keeper .sk-double[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}#sk-keys{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem}#keeper #sk-keys button{min-height:var(--key);padding:0;font-size:1.5rem;font-weight:500}#keeper #sk-keys .sk-op{color:var(--accent)}#keeper #sk-keys .sk-wide{grid-column:span 2}#keeper #sk-keys #sk-go{font-size:1.15rem;font-weight:650}#sk-keys.sk-idle{opacity:.35}@media print{#keeper{display:none}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://airplanegamestudio.github.io/rummy-score-keeper/","url":"https://airplanegamestudio.github.io/rummy-score-keeper/","name":"Rummy score keeper: a free score calculator for your phone","description":"Put in the names, then each round's points, and see who's ahead. For rummy with real cards: gin, 500, contract and pool rummy too. Nothing to install.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Airplane Games","url":"https://airplanegamestudio.github.io/"},"breadcrumb":{"@id":"https://airplanegamestudio.github.io/rummy-score-keeper/#breadcrumb"},"publisher":{"@type":"Organization","name":"Airplane Games Studio","email":"airplanegamestudio@gmail.com","url":"https://airplanegamestudio.github.io/","logo":"https://airplanegamestudio.github.io/five-suit-rummy/icon.png"}},{"@type":"BreadcrumbList","@id":"https://airplanegamestudio.github.io/rummy-score-keeper/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Airplane Games","item":"https://airplanegamestudio.github.io/"},{"@type":"ListItem","position":2,"name":"Rummy score keeper","item":"https://airplanegamestudio.github.io/rummy-score-keeper/"}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="site" href="/">Airplane Games</a></div></header>
+<main>
+<section class="wrap" id="keeper" aria-labelledby="sk-title">
+<p class="crumbs small"><a href="/">Airplane Games</a> › Rummy score keeper</p>
+<h1 id="sk-title">Rummy score keeper</h1>
+<p id="sk-off">The score keeper needs JavaScript, and it's turned off in this browser. You can <a href="/five-suit-rummy/score-sheet/">print a score sheet</a> instead.</p>
+<p id="sk-lost" class="small" hidden>This browser won't let the page keep your match, so don't close it until you've finished.</p>
+<div id="sk-setup" hidden>
+<h2 id="sk-heading">Who's playing?</h2>
+<div id="sk-names"></div>
+<fieldset id="sk-styles">
+<legend>How do you score?</legend>
+<label><input type="radio" name="sk-style" value="low"><span><strong>Lowest total wins</strong> You count the cards you're left with</span></label>
+<label><input type="radio" name="sk-style" value="high"><span><strong>Highest total wins</strong> You count your own points, as in 500</span></label>
+<label><input type="radio" name="sk-style" value="winner"><span><strong>The winner takes the points</strong> Go out, and you get what the others hold</span></label>
+</fieldset>
+<div class="sk-ends">
+<label for="sk-end">It ends</label>
+<select id="sk-end"></select>
+<input id="sk-n" type="text" inputmode="numeric" maxlength="5" autocomplete="off" aria-label="How many" hidden>
+</div>
+<div class="sk-bar"><button type="button" id="sk-back">Back</button><button type="button" id="sk-start" class="sk-main">Start</button></div>
+</div>
+<div id="sk-play" hidden>
+<div role="status">
+<h2 id="sk-ahead"></h2>
+<p id="sk-next" class="small"></p>
+</div>
+<ol id="sk-board"></ol>
+<div id="sk-history" class="scroll">
+<table id="sk-rounds"><caption>Tap a round to change it</caption><thead></thead><tbody></tbody></table>
+</div>
+<p id="sk-more"><button type="button" id="sk-finish">Finish the match</button><button type="button" id="sk-change">Names and rules</button></p>
+<div class="sk-bar"><button type="button" id="sk-undo">Undo</button><button type="button" id="sk-round" class="sk-main">Add round 1</button></div>
+</div>
+<div id="sk-entry" role="dialog" aria-modal="true" aria-labelledby="sk-ask" tabindex="-1" hidden>
+<div class="sk-top"><button type="button" id="sk-close">Back</button><strong id="sk-which"></strong><button type="button" id="sk-drop" hidden>Remove</button></div>
+<p id="sk-ask" aria-live="polite"></p>
+<ul id="sk-people"></ul>
+<div id="sk-keys">
+<button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button><button type="button" data-key="back" class="sk-op" aria-label="Delete">⌫</button>
+<button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button><button type="button" data-key="+" class="sk-op" aria-label="Plus">+</button>
+<button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button><button type="button" data-key="-" class="sk-op" aria-label="Minus">−</button>
+<button type="button" data-key="0" class="sk-wide">0</button><button type="button" data-key="next" id="sk-go" class="sk-wide sk-main">Next</button>
+</div>
+</div>
+</section>
+<section class="wrap" aria-labelledby="which">
+<h2 id="which">What to pick for your game</h2>
+<table>
+<caption>The usual ways to score each kind of rummy</caption>
+<thead><tr><th scope="col">Game</th><th scope="col">How you score</th><th scope="col">It ends</th></tr></thead>
+<tbody>
+<tr><td>Basic rummy</td><td>The winner takes the points</td><td>When somebody reaches 100, or what you agree</td></tr>
+<tr><td>Basic rummy, with penalty points</td><td>Lowest total wins</td><td>When somebody reaches 100</td></tr>
+<tr><td>500 rummy</td><td>Highest total wins</td><td>When somebody reaches 500</td></tr>
+<tr><td>Gin rummy</td><td>Highest total wins</td><td>When somebody reaches 100</td></tr>
+<tr><td>Contract rummy, or May I?</td><td>Lowest total wins</td><td>After 7 rounds</td></tr>
+<tr><td>Pool rummy, from India</td><td>Lowest total wins</td><td>When all but one reach 101, or 201</td></tr>
+<tr><td>Canasta</td><td>Highest total wins, with a name for each pair</td><td>When somebody reaches 5,000</td></tr>
+</tbody>
+</table>
+<p>Not sure what the cards are worth? It's in the <a href="/rummy-rules-and-variants/#scoring">rummy rules</a>. If your family does it another way, that's fine: the page only adds up.</p>
+</section>
+<section class="wrap" aria-labelledby="quick">
+<h2 id="quick">Quicker at the table</h2>
+<ul>
+<li><strong>Add as they read.</strong> "Ten, ten, five" is 10 + 10 + 5. In 500, type what you put down, then minus, then what you were left with.</li>
+<li><strong>Went out?</strong> Just press Next. Nothing typed counts as 0.</li>
+<li><strong>Wrong number?</strong> Undo takes back the last thing you did. For an older one, tap its round.</li>
+<li><strong>Somebody's late?</strong> Add them under Names and rules. They start on 0, so tap a round if you want to give them some points.</li>
+</ul>
+</section>
+<section class="wrap" aria-labelledby="keeps">
+<h2 id="keeps">Where the scores are</h2>
+<p>In this browser, on this phone or computer, and nowhere else. The page sends nothing: not the names, not the points. Lock the phone or close the page, and the match is there when you come back. Once you've opened it, it opens with no connection too.</p>
+<p>Safari can forget a page you haven't opened for a week, and a private tab forgets when you close it.</p>
+</section>
+<section class="wrap" aria-labelledby="more">
+<h2 id="more">More for the table</h2>
+<ul>
+<li><a href="/five-suit-rummy/score-sheet/">A rummy score sheet to print</a>, if you'd rather have paper.</li>
+<li><a href="/rummy-rules-and-variants/">Rummy rules, and how many cards to deal</a> for 2 to 6 players.</li>
+<li><a href="/offline-card-games-for-flights/">Card games to play on a plane</a>: eight that fit a tray table.</li>
+</ul>
+<div><p id="sk-ours">Nobody to play with tonight? <a href="/five-suit-rummy/">Five Suit Rummy</a> is our own rummy game for iPhone and iPad, and it's <a href="https://apps.apple.com/us/app/five-suit-rummy/id6832850603">free on the App Store</a>.</p></div>
+</section>
+<script>/* The score keeper's sums, with no page in them, so a test can run them by themselves (tests/test_card_408_score_keeper.py).
+   A match is plain data. Every function returns an answer or a new match, and changes nothing it was given. */
+const Score = (() => {
+  const STYLES = ['low', 'high', 'winner'];
+  const ENDS = { low: ['open', 'rounds', 'points', 'out'], high: ['open', 'rounds', 'points'], winner: ['open', 'rounds', 'points'] };
+  const MOST_PLAYERS = 10, BIGGEST = 99999;
+  const copy = value => JSON.parse(JSON.stringify(value));
+  const whole = (value, low, high) => Number.isInteger(value) && value >= low && value <= high;
+
+  /* "10+10+5" is 25 and "45-60" is -15. Nothing typed is 0. */
+  const sum = typed => (String(typed || '').match(/[+-]?\d+/g) || []).reduce((total, part) => total + Number(part), 0);
+
+  /* What is typed after one more key. Keys that make no sense there change nothing. */
+  const press = (typed, key) => {
+    const now = String(typed || '');
+    if (key === 'back') return now.slice(0, -1);
+    if (key === '+' || key === '-') {
+      if (now === '') return key === '-' ? '-' : '';
+      if (/[+-]$/.test(now)) return now === '-' ? (key === '-' ? '' : now) : now.slice(0, -1) + key;
+      return now.length < 40 ? now + key : now;
+    }
+    if (!/^\d$/.test(key)) return now;
+    const part = now.match(/\d*$/)[0];
+    if (part === '0') return now.slice(0, -1) + key;
+    return part.length < 5 && now.length < 40 ? now + key : now;
+  };
+
+  const fresh = (names, style, end) => ({
+    v: 1, style, end: copy(end), players: names.map(name => ({ name })), rounds: [], entry: null, finished: false,
+  });
+
+  /* What one round gave each player: a number, or null for somebody who wasn't in it. */
+  const given = (match, round) => {
+    if (match.style !== 'winner') return round.left.slice();
+    const pot = round.left.reduce((total, left, index) => total + (index === round.winner ? 0 : left || 0), round.gone || 0);
+    return round.left.map((left, index) => index === round.winner ? pot * (round.double ? 2 : 1) : left === null ? null : 0);
+  };
+
+  /* Totals after `upTo` rounds (all of them if it's left out). */
+  const totals = (match, upTo) => match.rounds.slice(0, upTo).reduce(
+    (sums, round) => given(match, round).map((points, index) => sums[index] + (points || 0)), match.players.map(() => 0));
+
+  /* Who is out of a match where players go out at a number of points, after `upTo` rounds. */
+  const out = (match, upTo) => totals(match, upTo).map(total => match.end.kind === 'out' && total >= match.end.n);
+
+  /* The players from first to last: {index, total, out, place}. Equal totals share a place, and where players go out,
+     whoever lasted longer comes first. If the last ones all go out together, the lowest of them wins. */
+  const standings = match => {
+    const sums = totals(match), way = match.style === 'low' ? 1 : -1, last = match.rounds.length + 1;
+    const lasted = sums.map(() => last);
+    for (let at = match.rounds.length; at > 0; at -= 1) out(match, at).forEach((gone, index) => { if (gone) lasted[index] = at; });
+    const rows = sums.map((total, index) => ({ index, total, out: lasted[index] < last }));
+    rows.sort((a, b) => lasted[b.index] - lasted[a.index] || way * (a.total - b.total) || a.index - b.index);
+    rows.forEach((row, at) => {
+      const before = rows[at - 1];
+      row.place = before && before.total === row.total && lasted[before.index] === lasted[row.index] ? before.place : at + 1;
+    });
+    if (rows.every(row => row.out)) rows.forEach(row => { row.out = row.place > 1; });
+    return rows;
+  };
+
+  /* Has the match reached the end it was given? */
+  const ended = match => {
+    const { kind, n } = match.end;
+    if (!match.rounds.length) return false;
+    if (kind === 'rounds') return match.rounds.length >= n;
+    if (kind === 'points') return totals(match).some(total => total >= n);
+    if (kind === 'out') return out(match).filter(gone => !gone).length <= 1;
+    return false;
+  };
+
+  /* The people in round `at` (0 is the first): everybody who wasn't out before it. */
+  const playing = (match, at) => out(match, at).map((gone, index) => gone ? -1 : index).filter(index => index >= 0);
+
+  /* Is this something this page saved? Anything else is thrown away rather than shown. */
+  const sound = match => {
+    try {
+      const count = match.players.length;
+      const row = round => Array.isArray(round.left) && round.left.length === count
+        && round.left.every(left => left === null || whole(left, -BIGGEST * 10, BIGGEST * 10))
+        && (match.style !== 'winner' || whole(round.winner, -1, count - 1));
+      const half = match.entry;  // a round that was being put in when the page went away
+      const halfSound = half === null || (half.at === match.rounds.length && half.typed.length === count && whole(half.who, -1, count - 1)
+        && whole(half.winner, -1, count - 1) && half.typed.every(typed => typed === null || typeof typed === 'string'));
+      return match.v === 1 && STYLES.includes(match.style) && ENDS[match.style].includes(match.end.kind)
+        && (match.end.kind === 'open' || whole(match.end.n, 1, BIGGEST)) && whole(count, 2, MOST_PLAYERS)
+        && match.players.every(player => typeof player.name === 'string' && player.name !== '')
+        && Array.isArray(match.rounds) && match.rounds.every(row) && halfSound && typeof match.finished === 'boolean';
+    } catch (error) { return false; }
+  };
+
+  /* A match that was finished by hand stays finished when a round in it is put right. */
+  const settled = (before, next) => {
+    next.finished = ended(next) || (before.finished && !ended(before));
+    if (next.finished) next.entry = null;
+    if (next.entry) next.entry.at = next.rounds.length;
+    return next;
+  };
+
+  /* Put a round in, new or changed, and see whether that ends the match. Changing an old one leaves a round that is only
+     half put in as it was. */
+  const withRound = (match, at, round) => {
+    const next = copy(match);
+    next.rounds[at] = copy(round);
+    if (at === match.rounds.length) next.entry = null;
+    return settled(match, next);
+  };
+  const withoutRound = (match, at) => {
+    const next = copy(match);
+    next.rounds.splice(at, 1);
+    return settled(match, next);
+  };
+
+  /* New names, people who came late or left, and other rules, with the rounds so far kept. `people` is [{name, was}]:
+     `was` is where that player sat before, or null for somebody new. */
+  const changed = (match, people, style, end) => {
+    const next = Object.assign(copy(match), { style, end: copy(end), players: people.map(({ name }) => ({ name })), entry: null });
+    next.rounds = match.rounds.map(round => {
+      const row = { left: people.map(({ was }) => was === null ? null : round.left[was]) };
+      if (match.style === 'winner') {
+        row.winner = people.findIndex(({ was }) => was === round.winner);
+        // What a player who left was holding still counts for whoever won that round.
+        row.gone = (round.gone || 0) + round.left.reduce((total, left, index) =>
+          total + (index === round.winner || people.some(({ was }) => was === index) ? 0 : left || 0), 0);
+        if (round.double) row.double = true;
+      }
+      return row;
+    });
+    return settled(match, next);
+  };
+
+  return { MOST_PLAYERS, BIGGEST, ENDS, sum, press, fresh, given, totals, out, standings, ended, playing, sound, withRound, withoutRound, changed, copy };
+})();
+/* The score keeper's page. The sums are in score-core.js, and the two are joined into one script when the site is built.
+   Everything lives in this browser's own storage. The page's own rules (its Content-Security-Policy) refuse any request. */
+(() => {
+  const KEPT_AS = 'rummy-score-keeper', UNDO_STEPS = 40;
+  const START_N = { low: { rounds: 7, points: 100, out: 101 }, high: { rounds: 7, points: 500 }, winner: { rounds: 7, points: 100 } };
+  const END_WORDS = { open: 'when we say so', rounds: 'after this many rounds', points: 'when somebody reaches', out: 'when all but one reach' };
+  const at = id => document.getElementById(id);
+  const root = document.documentElement, keeper = at('keeper'), ours = at('sk-ours'), oursHome = ours.parentNode;
+
+  /* ---- what is kept ---- */
+  let state = { match: null, undo: [], setup: null }, keeps = true;
+
+  const read = () => {
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem(KEPT_AS)); } catch (error) { saved = null; }
+    if (!saved || typeof saved !== 'object') return { match: null, undo: [], setup: null };
+    const setup = saved.setup && Array.isArray(saved.setup.people) && Score.ENDS[saved.setup.style] ? saved.setup : null;
+    return {
+      match: saved.match && Score.sound(saved.match) ? saved.match : null,
+      undo: Array.isArray(saved.undo) ? saved.undo.filter(step => step && Score.sound(step.was)) : [],
+      setup: setup && !(setup.change && !saved.match) ? setup : null,
+    };
+  };
+  const keep = () => {
+    try { localStorage.setItem(KEPT_AS, JSON.stringify(state)); keeps = true; } catch (error) { keeps = false; }
+    at('sk-lost').hidden = keeps;
+  };
+  /* A new match in place of the old one, which Undo brings back. */
+  const move = (what, match) => {
+    if (state.match) state.undo = state.undo.concat({ what, was: Object.assign(Score.copy(state.match), { entry: null }) }).slice(-UNDO_STEPS);
+    state.match = match;
+    state.setup = null;
+    keep();
+    draw(true);
+  };
+
+  /* ---- words ---- */
+  const number = value => (value < 0 ? '\u2212' : '') + String(Math.abs(value)).replace(/\B(?=(\d{3})+$)/g, ',');
+  const count = (value, word) => number(value) + ' ' + word + (value === 1 ? '' : 's');
+  const list = names => names.length < 2 ? names.join('') : names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
+  const shown = typed => String(typed).replace(/-/g, '\u2212').replace(/(\d)([+\u2212])/g, '$1 $2 ');
+  const name = index => state.match.players[index].name;
+  const rules = match => {
+    const { kind, n } = match.end, low = match.style === 'low';
+    const how = low ? 'Lowest total wins' : match.style === 'high' ? 'Highest total wins' : 'The winner takes the points';
+    if (kind === 'points') return how + (low ? ', once somebody reaches ' : ', first to ') + number(n) + '.';
+    if (kind === 'out') return how + ', and you\u2019re out at ' + number(n) + '.';
+    return how + '.';
+  };
+  const headline = (match, rows) => {
+    const first = rows.filter(row => row.place === 1), names = list(first.map(row => name(row.index)));
+    if (match.finished) return first.length > 1 ? names + ' tie' : names + ' wins';
+    if (!match.rounds.length) return 'No points yet';
+    if (first.length > 1) return names + ' are level';
+    return names + ' is ahead by ' + number(Math.abs(rows[1].total - rows[0].total));
+  };
+  const underline = (match, rows) => {
+    const rounds = match.rounds.length;
+    if (match.finished) return 'With ' + count(rows[0].total, 'point') + (rows[1].place === 1 ? ' each' : '') + ', after ' + count(rounds, 'round') + '.';
+    return 'Round ' + (rounds + 1) + (match.end.kind === 'rounds' ? ' of ' + Math.max(match.end.n, rounds + 1) : '') + ' is next. ' + rules(match);
+  };
+
+  /* ---- small helpers for the page ---- */
+  const make = (tag, className, text) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+  };
+  const button = (className, text, press) => {
+    const element = make('button', className, text);
+    element.type = 'button';
+    element.addEventListener('click', press);
+    return element;
+  };
+
+  /* ---- who's playing, and how ---- */
+  const blankSetup = () => ({ change: false, people: [{ name: '', was: null }, { name: '', was: null }], style: 'low', kind: 'open', n: {} });
+  const setupFrom = (match, change) => ({
+    change, people: match.players.map((player, index) => ({ name: player.name, was: change ? index : null })),
+    style: match.style, kind: match.end.kind, n: match.end.kind === 'open' ? {} : { [match.style + match.end.kind]: match.end.n },
+  });
+  const endNumber = setup => setup.n[setup.style + setup.kind] || START_N[setup.style][setup.kind];
+  const real = person => person.name.trim() !== '' || person.was !== null;
+
+  const nameRow = index => {
+    const person = state.setup.people[index], row = make('div', 'sk-name'), field = document.createElement('input');
+    Object.assign(field, { type: 'text', value: person.name, maxLength: 16, autocomplete: 'off', spellcheck: false, placeholder: 'Player ' + (index + 1) });
+    field.setAttribute('aria-label', 'Name of player ' + (index + 1));
+    field.setAttribute('autocapitalize', 'words');
+    field.setAttribute('enterkeyhint', 'next');
+    field.addEventListener('input', () => {
+      person.name = field.value;
+      growNames();
+      keep();
+    });
+    field.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' || event.isComposing) return;
+      event.preventDefault();
+      const next = at('sk-names').children[state.setup.people.indexOf(person) + 1];
+      if (next && field.value.trim()) next.querySelector('input').focus(); else field.blur();
+    });
+    row.append(field, button('sk-x', '\u00d7', () => {
+      state.setup.people = state.setup.people.filter(other => other !== person);
+      keep();
+      drawNames();
+    }));
+    return row;
+  };
+  /* One empty box is always waiting under the last name, so nobody has to press "add". */
+  const growNames = () => {
+    const { people } = state.setup, rows = at('sk-names');
+    if (people.length < Score.MOST_PLAYERS && real(people[people.length - 1])) {
+      people.push({ name: '', was: null });
+      rows.append(nameRow(people.length - 1));
+    }
+    const enough = people.filter(real).length > 2;
+    people.forEach((person, index) => {
+      const x = rows.children[index].querySelector('button');
+      x.hidden = !(enough && real(person));
+      x.setAttribute('aria-label', 'Take out ' + (person.name.trim() || 'player ' + (index + 1)));
+    });
+  };
+  const drawNames = () => {
+    while (state.setup.people.length < 2) state.setup.people.push({ name: '', was: null });
+    at('sk-names').replaceChildren(...state.setup.people.map((_person, index) => nameRow(index)));
+    growNames();
+  };
+  const drawRules = () => {
+    const setup = state.setup, started = setup.change && state.match.rounds.length > 0;
+    // Once there are rounds, "the winner takes the points" can't become one of the others, or the other way round.
+    const styles = Array.from(document.querySelectorAll('#sk-styles input'));
+    styles.forEach(choice => {
+      choice.checked = choice.value === setup.style;
+      choice.closest('label').hidden = started && (choice.value === 'winner') !== (state.match.style === 'winner');
+    });
+    at('sk-styles').hidden = started && state.match.style === 'winner';
+    const kinds = Score.ENDS[setup.style];
+    if (!kinds.includes(setup.kind)) setup.kind = 'open';
+    at('sk-end').replaceChildren(...kinds.map(kind => {
+      const option = make('option', '', END_WORDS[kind]);
+      option.value = kind;
+      option.selected = kind === setup.kind;
+      return option;
+    }));
+    at('sk-n').hidden = setup.kind === 'open';
+    if (setup.kind !== 'open') at('sk-n').value = endNumber(setup);
+  };
+  const drawSetup = () => {
+    const setup = state.setup;
+    at('sk-heading').textContent = setup.change ? 'Names and rules' : 'Who\u2019s playing?';
+    at('sk-start').textContent = setup.change ? 'Done' : 'Start';
+    at('sk-back').hidden = !state.match;
+    drawNames();
+    drawRules();
+  };
+  const start = () => {
+    const setup = state.setup, end = { kind: setup.kind, n: setup.kind === 'open' ? 0 : endNumber(setup) };
+    let people = setup.people.filter(real);
+    if (people.length < 2) people = setup.people.slice(0, 2);
+    people = people.map((person, index) => ({ was: person.was, name: person.name.trim() || 'Player ' + (index + 1) }));
+    if (setup.change) move('change', Score.changed(state.match, people, setup.style, end));
+    else move('new match', Score.fresh(people.map(person => person.name), setup.style, end));
+  };
+
+  /* ---- the scores ---- */
+  const drawPlay = () => {
+    const match = state.match, rows = Score.standings(match), rounds = match.rounds.length;
+    at('sk-ahead').textContent = headline(match, rows);
+    at('sk-next').textContent = underline(match, rows);
+    const last = rounds ? Score.given(match, match.rounds[rounds - 1]) : [];
+    at('sk-board').replaceChildren(...rows.map(row => {
+      const line = make('li', row.place === 1 && rounds ? 'sk-first' : row.out ? 'sk-gone' : '');
+      const points = last[row.index];
+      line.append(make('span', 'sk-place', rounds ? String(row.place) : ''), make('span', 'sk-who', name(row.index)),
+        make('span', 'sk-last', row.out ? 'out' : points === undefined || points === null || match.finished ? '' : (points < 0 ? '' : '+') + number(points)),
+        make('span', 'sk-total', number(row.total)));
+      return line;
+    }));
+    const table = at('sk-rounds'), head = make('tr'), body = make('tbody');
+    at('sk-history').hidden = !rounds;
+    head.append(make('th', 'sk-round', 'Round'), ...match.players.map(player => make('th', '', player.name)));
+    head.querySelectorAll('th').forEach(cell => { cell.scope = 'col'; });
+    match.rounds.forEach((round, index) => {
+      const line = make('tr'), cell = make('th', 'sk-round');
+      cell.scope = 'row';
+      const fix = button('sk-fix', String(index + 1), () => {});
+      fix.setAttribute('aria-label', 'Change round ' + (index + 1));
+      cell.append(fix);
+      line.append(cell, ...Score.given(match, round).map(points => make('td', '', points === null ? '\u2013' : number(points))));
+      line.addEventListener('click', () => openRound(index));
+      body.prepend(line);
+    });
+    table.tHead.replaceChildren(head);
+    table.tBodies[0].replaceWith(body);
+    at('sk-round').textContent = match.finished ? 'Play again' : (match.entry ? 'Back to round ' : 'Add round ') + (rounds + 1);
+    const step = state.undo[state.undo.length - 1];
+    at('sk-undo').hidden = !step;
+    if (step) at('sk-undo').textContent = 'Undo ' + step.what;
+    at('sk-finish').hidden = !rounds;
+    at('sk-finish').textContent = match.finished ? 'Keep playing' : 'Finish the match';
+    at('sk-change').textContent = match.finished ? 'New players' : 'Names and rules';
+    if (match.finished) at('sk-more').after(ours); else oursHome.append(ours);
+  };
+
+  /* ---- putting a round in ---- */
+  let entry = null;  // {at, typed, winner, double, who, again, old}; a new round's is kept with the match, a changed one's isn't
+  const inRound = () => Score.playing(state.match, entry.at);
+  const needs = index => index !== entry.winner && entry.typed[index] === null;
+  const asRound = () => {
+    const seats = inRound(), taking = state.match.style === 'winner';
+    const round = { left: entry.typed.map((typed, index) => seats.includes(index) && !(taking && index === entry.winner) ? Score.sum(typed) : taking && seats.includes(index) ? 0 : null) };
+    if (taking) {
+      Object.assign(round, { winner: entry.winner, gone: entry.gone || 0 });
+      if (entry.double) round.double = true;
+    }
+    return round;
+  };
+  const openRound = index => {
+    const match = state.match, old = match.rounds[index];
+    if (old) {
+      entry = { at: index, old: true, winner: match.style === 'winner' ? old.winner : -1, double: Boolean(old.double), gone: old.gone || 0, again: true,
+        typed: old.left.map((left, seat) => match.style === 'winner' && seat === old.winner ? null : left === null ? null : String(left)) };
+    } else {
+      entry = match.entry || { at: match.rounds.length, old: false, winner: -1, double: false, gone: 0, again: false, typed: match.players.map(() => null) };
+    }
+    if (old || !match.entry || (entry.who >= 0 && !inRound().includes(entry.who))) entry.who = match.style === 'winner' && entry.winner < 0 ? -1 : inRound().find(seat => seat !== entry.winner);
+    keepEntry();
+    at('sk-people').replaceChildren(...inRound().map(seat => {
+      const line = make('li'), pick = button('sk-person', undefined, () => choose(seat));
+      line.dataset.seat = seat;
+      pick.append(make('span', 'sk-who', name(seat)), make('span', 'sk-typed'), make('span', 'sk-worth'));
+      line.append(pick);
+      if (match.style === 'winner') {
+        line.append(button('sk-double', 'Double', () => { entry.double = !entry.double; keepEntry(); drawEntry(); }));
+      }
+      return line;
+    }));
+    at('sk-people').classList.toggle('sk-many', inRound().length > 5);
+    at('sk-drop').hidden = !old;
+    at('sk-which').textContent = 'Round ' + (index + 1);
+    showEntry(true);
+    drawEntry();
+    at('sk-entry').focus();
+  };
+  const keepEntry = () => {
+    if (!entry.old) state.match.entry = entry;
+    keep();
+  };
+  const choose = seat => {
+    if (state.match.style === 'winner' && entry.winner < 0) {
+      entry.winner = seat;
+      entry.typed[seat] = null;
+      entry.who = inRound().find(needs);
+      if (entry.who === undefined) entry.who = inRound().find(other => other !== seat);
+    } else if (seat === entry.winner) {
+      entry.winner = -1;
+      entry.who = -1;
+    } else entry.who = seat;
+    entry.again = entry.who >= 0 && entry.typed[entry.who] !== null;
+    keepEntry();
+    drawEntry();
+  };
+  const press = key => {
+    if (entry.who < 0) return;
+    if (key === 'next') return next();
+    const now = entry.again && /^\d$/.test(key) ? '' : entry.typed[entry.who];
+    entry.typed[entry.who] = Score.press(now, key);
+    if (entry.typed[entry.who] === '' && key === 'back') entry.typed[entry.who] = null;
+    entry.again = false;
+    keepEntry();
+    drawEntry();
+  };
+  const after = () => {
+    const seats = inRound(), from = seats.indexOf(entry.who);
+    return seats.slice(from + 1).concat(seats.slice(0, from)).find(needs);
+  };
+  const next = () => {
+    if (entry.typed[entry.who] === null) entry.typed[entry.who] = '';
+    const who = after();
+    if (who !== undefined) {
+      Object.assign(entry, { who, again: false });
+      keepEntry();
+      return drawEntry();
+    }
+    const done = entry, round = asRound();
+    closeEntry();
+    move((done.old ? 'change' : 'round ' + (done.at + 1)), Score.withRound(state.match, done.at, round));
+  };
+  const drawEntry = () => {
+    const taking = state.match.style === 'winner', asking = entry.who < 0;
+    at('sk-ask').textContent = asking ? 'Who went out?' : state.match.style === 'high' ? name(entry.who) + '\u2019s points' : 'What was ' + name(entry.who) + ' left with?';
+    const given = taking && !asking ? Score.given(state.match, asRound()) : [];
+    Array.from(at('sk-people').children).forEach(line => {
+      const seat = Number(line.dataset.seat), typed = entry.typed[seat], active = seat === entry.who, won = seat === entry.winner;
+      const adding = typed !== null && /\d[+-]/.test(typed);
+      line.className = active ? 'sk-active' : won ? 'sk-won' : '';
+      line.querySelector('.sk-typed').textContent = won ? 'went out' : adding ? shown(typed) : '';
+      line.querySelector('.sk-worth').textContent = won ? '+' + number(given[seat] || 0) : typed === null ? (active ? '0' : '') : typed === '-' ? '\u2212' : number(Score.sum(typed));
+      line.querySelector('.sk-worth').classList.toggle('sk-waiting', !won && typed === null);
+      line.querySelector('.sk-person').setAttribute('aria-current', String(active));
+      const double = line.querySelector('.sk-double');
+      if (double) { double.hidden = !won; double.setAttribute('aria-pressed', String(entry.double)); }
+      if (active) line.scrollIntoView({ block: 'nearest' });
+    });
+    at('sk-keys').classList.toggle('sk-idle', asking);
+    at('sk-keys').querySelectorAll('button').forEach(key => { key.disabled = asking; });
+    at('sk-go').textContent = !asking && after() === undefined ? 'Save round ' + (entry.at + 1) : 'Next';
+  };
+  const showEntry = open => {
+    at('sk-entry').hidden = !open;
+    root.classList.toggle('sk-entering', open);
+    [document.querySelector('body > header'), document.querySelector('body > footer'), at('sk-play')]
+      .concat(Array.from(document.querySelectorAll('main > section')).filter(section => section !== keeper))
+      .filter(Boolean).forEach(element => { element.inert = open; });
+  };
+  const closeEntry = () => { entry = null; showEntry(false); };
+
+  /* ---- which part shows ---- */
+  const draw = top => {
+    if (!state.match && !state.setup) state.setup = blankSetup();
+    const setting = Boolean(state.setup);
+    root.classList.toggle('sk-playing', !setting);
+    root.classList.toggle('sk-finished', !setting && state.match.finished);
+    at('sk-setup').hidden = !setting;
+    at('sk-play').hidden = setting;
+    if (setting) { oursHome.append(ours); drawSetup(); } else drawPlay();
+    if (top) window.scrollTo(0, 0);
+  };
+  const reload = () => {
+    if (entry) closeEntry();
+    state = read();
+    draw(false);
+  };
+
+  /* ---- buttons ---- */
+  at('sk-start').addEventListener('click', start);
+  at('sk-back').addEventListener('click', () => { state.setup = null; keep(); draw(true); });
+  at('sk-styles').addEventListener('change', event => { state.setup.style = event.target.value; keep(); drawRules(); });
+  at('sk-end').addEventListener('change', event => { state.setup.kind = event.target.value; keep(); drawRules(); });
+  at('sk-n').addEventListener('input', event => {
+    const typed = Number(event.target.value.replace(/\D/g, ''));
+    state.setup.n[state.setup.style + state.setup.kind] = Math.min(typed, Score.BIGGEST) || 0;
+    keep();
+  });
+  at('sk-n').addEventListener('focus', event => event.target.select());
+  at('sk-n').addEventListener('blur', drawRules);
+  at('sk-round').addEventListener('click', () => {
+    const match = state.match;
+    if (match.finished) move('new match', Score.fresh(match.players.map(player => player.name), match.style, match.end));
+    else openRound(match.rounds.length);
+  });
+  at('sk-undo').addEventListener('click', () => {
+    state.match = state.undo.pop().was;
+    keep();
+    draw(true);
+  });
+  at('sk-finish').addEventListener('click', () => {
+    const finished = !state.match.finished, end = finished ? state.match.end : { kind: 'open', n: 0 };
+    move(finished ? 'finish' : 'keep playing', Object.assign(Score.copy(state.match), { finished, end, entry: null }));
+  });
+  at('sk-change').addEventListener('click', () => { state.setup = setupFrom(state.match, !state.match.finished); keep(); draw(true); });
+  at('sk-close').addEventListener('click', () => { closeEntry(); draw(false); });
+  at('sk-drop').addEventListener('click', () => {
+    const gone = entry.at;
+    closeEntry();
+    move('change', Score.withoutRound(state.match, gone));
+  });
+  at('sk-keys').addEventListener('click', event => {
+    const key = event.target.closest('button');
+    if (key) press(key.dataset.key);
+  });
+  document.addEventListener('keydown', event => {
+    if (!entry || event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.key === 'Escape') { event.preventDefault(); closeEntry(); return draw(false); }
+    const focused = document.activeElement;
+    if (event.key === 'Enter' && focused && focused.tagName === 'BUTTON' && !focused.closest('#sk-keys') && !(entry.who >= 0 && focused.closest('.sk-person'))) return;
+    const key = { Enter: 'next', Backspace: 'back', '\u2212': '-' }[event.key] || event.key;
+    if (!/^([0-9]|\+|-|next|back)$/.test(key)) return;
+    event.preventDefault();
+    press(key);
+  });
+  /* The same match open in two tabs, or a page the browser put away and brought back. */
+  window.addEventListener('storage', event => { if (event.key === KEPT_AS || event.key === null) reload(); });
+  window.addEventListener('pageshow', event => { if (event.persisted) reload(); });
+
+  at('sk-off').hidden = true;
+  state = read();
+  keep();
+  draw(false);
+  if (state.match && state.match.entry && !state.setup) openRound(state.match.entry.at);
+  // The foot of the page isn't there yet when this runs, and it mustn't be reachable behind a round either.
+  document.addEventListener('DOMContentLoaded', () => { if (entry) showEntry(true); });
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => { navigator.serviceWorker.register('/rummy-score-keeper/offline.js').catch(() => {}); });
+  }
+})();</script>
+</main>
+<footer><div class="wrap"><p>Airplane Games Studio · <a href="mailto:airplanegamestudio@gmail.com">airplanegamestudio@gmail.com</a></p></div></footer>
+</body>
+</html>
